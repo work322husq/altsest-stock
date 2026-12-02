@@ -94,7 +94,7 @@
     <vendorCode>HM-1050</vendorCode>
     <price>2490.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-11690">
     <vendorCode>HM-1350 PRO</vendorCode>
@@ -448,7 +448,7 @@
     <vendorCode>L-1-02 Li</vendorCode>
     <price>825.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-31324">
     <vendorCode>GZE-5052</vendorCode>
@@ -742,7 +742,7 @@
     <vendorCode>EMR75M</vendorCode>
     <price>69500.10</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-38954">
     <vendorCode>MTC-CW-22</vendorCode>
@@ -1480,7 +1480,7 @@
     <vendorCode>SVHR2x10</vendorCode>
     <price>5695.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="alt-56519">
     <vendorCode>CRH-1800 B Body</vendorCode>
@@ -1516,7 +1516,7 @@
     <vendorCode>WM-2000R</vendorCode>
     <price>732.30</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="alt-57029">
     <vendorCode>RH-1400 MAX</vendorCode>
@@ -1594,7 +1594,7 @@
     <vendorCode>SVHR3x8</vendorCode>
     <price>7790.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-58303">
     <vendorCode>InverMig 350</vendorCode>
@@ -1984,7 +1984,7 @@
     <vendorCode>RH-1600 PROFI</vendorCode>
     <price>3690.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-68467">
     <vendorCode>SVHR1x10</vendorCode>
@@ -2146,7 +2146,7 @@
     <vendorCode>CERVASCAN</vendorCode>
     <price>130000.00</price>
     <price_special>123500.00</price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-74630">
     <vendorCode>SALT 404 PRO-528140101</vendorCode>
@@ -2962,6 +2962,6 @@
     <vendorCode>518001004</vendorCode>
     <price>654.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
 </offers>
