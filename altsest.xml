@@ -1270,7 +1270,7 @@
     <vendorCode>GZE-0810</vendorCode>
     <price>39990.00</price>
     <price_special>37990.00</price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="alt-52139">
     <vendorCode>HG-2003RD</vendorCode>
@@ -1330,7 +1330,7 @@
     <vendorCode>LL-1505G</vendorCode>
     <price>4245.90</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="alt-53298">
     <vendorCode>SALW 507 HOME</vendorCode>
@@ -2542,7 +2542,7 @@
     <vendorCode>CT-21B SET</vendorCode>
     <price>6250.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="alt-81865">
     <vendorCode>CD-20BR PROFI</vendorCode>
