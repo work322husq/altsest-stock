@@ -784,7 +784,7 @@
     <vendorCode>EStick 200 III</vendorCode>
     <price>9500.10</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-40117">
     <vendorCode>CV-850 SE</vendorCode>
@@ -1720,7 +1720,7 @@
     <vendorCode>HVZ 445 SE</vendorCode>
     <price>3197.10</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="alt-61009">
     <vendorCode>LIMITED 1500i</vendorCode>
@@ -1834,7 +1834,7 @@
     <vendorCode>MTC-1000 Profi</vendorCode>
     <price>5855.10</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="alt-63735">
     <vendorCode>CD-20-2 Li-Ion</vendorCode>
